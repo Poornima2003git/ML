@@ -1,0 +1,152 @@
+Machine Learning (ML)
+Definition:
+Machine Learning is a branch of Artificial Intelligence (AI) that enables systems to learn patterns from data and make decisions or predictions without being explicitly programmed.
+Instead of writing rules manually, we provide data to an algorithm, and it learns the relationships between inputs and outputs.
+
+Types of Machine Learning:
+There are three main types: Supervised, Unsupervised, and Reinforcement Learning.
+
+Supervised Learning
+
+Definition: The model is trained on a dataset that contains both inputs (X) and their outputs (Y) (labeled data).
+
+Goal: Learn the mapping function f(X)→Y.
+
+Analogy: Like learning with a teacher who provides the correct answers during training.
+
+
+Subtypes of Supervised Learning:
+
+1.Classification:
+
+Predicts categorical (discrete) outputs.
+
+Example: Spam email detection (Spam / Not Spam), disease diagnosis (Positive / Negative).
+
+2.Regression:
+
+Predicts continuous (numerical) outputs.
+
+Example: Predicting house prices, salary prediction, temperature forecasting.
+
+
+
+
+
+
+Unsupervised Learning
+
+Definition: The model is trained on unlabeled data (only inputs, no outputs).
+
+Goal: Discover hidden patterns, groupings, or structure in the data.
+
+Analogy: Like exploring without a guide – the model organizes data on its own.
+
+
+Subtypes of Unsupervised Learning:
+
+1.Clustering
+
+Groups similar data points together.
+
+Example: Customer segmentation (grouping shoppers with similar behavior).
+
+2.Association
+
+Finds relationships between variables in large datasets.
+
+Example: Market basket analysis (people who buy bread often buy butter).
+
+3.Dimensionality Reduction
+
+Reduces the number of features while keeping essential information.
+
+Example: Compressing image data using PCA.
+
+
+
+
+
+
+
+Reinforcement Learning (RL)
+
+Definition: An agent learns by interacting with an environment, taking actions, and receiving rewards or penalties as feedback.
+
+Goal: Learn the best sequence of actions (policy) to maximize long-term rewards.
+
+Analogy: Like training a pet — reward good behavior, punish bad behavior.
+
+Subtypes of Reinforcement Learning
+
+1.Positive Reinforcement
+
+Strengthens behavior by giving rewards.
+
+Example: Game AI getting points for correct moves.
+
+2.Negative Reinforcement
+
+Strengthens behavior by removing negative outcomes.
+
+Example: Robot avoids obstacles to prevent penalties.
+
+
+
+
+Regression in Supervised Learning
+
+Definition: Regression is a supervised learning technique used to predict a continuous (numerical) output based on one or more input variables.
+
+Examples:
+
+Predicting house prices
+
+Predicting salary based on experience
+
+Predicting temperature
+
+
+Simple Linear Regression (SLR)
+Definition:
+Simple Linear Regression is the most basic form of regression that models the relationship between:
+One independent variable (X) → input
+One dependent variable (Y) → output (continuous)
+
+It tries to fit a straight line through the data points that best represents the relationship between X and Y.
+
+Example: House Price Prediction
+
+Equation: Y=β0+β1X+ϵ
+
+Where:
+Y: Dependent variable (predicted output)
+X: Independent variable (input feature)
+β0: Intercept (value of Y when X = 0)
+β1: Slope (change in Y for a unit change in X)
+ϵ: Error term (difference between actual and predicted values)
+
+
+Steps in Simple Linear Regression
+
+Collect Data → Input (X), Output (Y)
+
+Plot Data → Scatter plot to see linear trend
+
+Fit Line → Use least squares to calculate slope (β1) and intercept (β0)
+
+Prediction → Use the regression equation to predict Y for new values of X
+
+Evaluate Model → Check accuracy using metrics
+
+
+
+Evaluation Metrics
+
+To measure performance:
+
+MSE (Mean Squared Error): Average squared difference between actual and predicted values
+
+RMSE (Root Mean Squared Error): Square root of MSE (in same unit as Y)
+
+R² (Coefficient of Determination): Explains how much of the variation in Y is explained by X (value between 0 and 1)
